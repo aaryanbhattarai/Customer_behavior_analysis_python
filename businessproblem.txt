@@ -1,0 +1,33 @@
+
+Business Problem Statement:
+
+"We are Southern Shores Retail, a leading retail company in America,
+and we want your help to understand our customers’ shopping habits better. 
+Over the past year, we’ve noticed changes in how different groups of customers 
+shop across product categories, sales channels (online vs. in-store), and 
+demographics. We want to figure out which factors—like discounts, product reviews,
+seasons, or payment methods—affect purchase decisions and encourage repeat buying.
+Our goal is to use these insights to improve sales, enhance customer satisfaction, and 
+uild long-term loyalty. We will provide our historical sales and customer data for your analysis."
+
+
+
+You are tasked with analyzing the company’s consumer behavior dataset to answer the 
+following overarching business question: 
+“How can the company leverage consumer shopping data to identify trends, improve 
+customer engagement, and optimize marketing and product strategies?” 
+
+
+
+Deliverables 
+1. Data Preparation & Modeling (Python): Clean and transform the raw dataset for 
+analysis.
+
+2. Data Analysis (SQL): Organize the data into a structured format, simulate business 
+transactions, and run queries to extract insights on customer segments, loyalty, and 
+purchase drivers.
+
+3. Visualization & Insights (Power BI): Build an interactive dashboard that highlights key 
+patterns and trends, enabling stakeholders to make data-driven decisions. 
+
+
